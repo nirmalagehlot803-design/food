@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>dounat templet</title>
+  
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+        .card:hover{
+            transform:translatey(-8px);
+            box-shadow: 0 0 25px rgba(0,255,255,0.6);
+            background-color:lightgoldenrodyellow;
+        }
+    </style>
+</head>
+<body style="background-color:lightcyan;">
+
+	<!-- NAVBAR -->
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark shadow-sm py-3 fixed-top">
+  <div class="container fluid">
+    <a class="navbar-brand fw-bold fs-3" href="#">🍩 Donut Bliss</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#products">Donuts</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script type="text/javascript">
+       $('.js-scroll-trigger').click(function () {
+            $('.navbar-collapse').collapse('hide');
+        });
+    </script>
+
+<!-- HERO -->
+<section id="home" class="bg-warning bg-opacity-25 py-5" style="background: url(t.jpg); background-repeat: no-repeat;background-size: cover;">
+  <div class="container text-center py-5">
+    <h1 class="fw-bold display-4">Fresh & Delicious Donuts</h1>
+    <p class="lead mt-3 fw-bold">Made daily with love and premium ingredients.</p>
+    <a href="#products" class="btn btn-primary btn-lg mt-3">Explore Donuts</a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Our Donut Selection</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="images/7.jpg" class="card-img-top" alt="Chocolate Donut"style="height:400px; width:415px;">
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Glazed</h5>
+            <p class="card-text">A rich chocolate-glazed delight.</p>
+            <p class="fw-bold">$3.50</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="images/8.jpg" class="card-img-top" alt="Sprinkles Donut" style="height:400px; width:415px;">
+          <div class="card-body">
+            <h5 class="card-title">Rainbow Sprinkles</h5>
+            <p class="card-text">Colorful sprinkles on soft dough.</p>
+            <p class="fw-bold">$3.00</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="images/9.jpg" class="card-img-top" alt="Strawberry Frosted" style="height:400px; width:415px;">
+          <div class="card-body">
+            <h5 class="card-title">Strawberry Frosted</h5>
+            <p class="card-text">Sweet strawberry icing perfection.</p>
+            <p class="fw-bold">$3.25</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">About Us</h2>
+
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <p class="lead fw-bold">
+          Donut Bliss has been serving freshly baked donuts since 2010.
+          Every donut is handcrafted with premium ingredients to deliver a
+          perfect taste in every bite.
+        </p>
+        <p>We are committed to quality, freshness, and happiness.</p>
+      </div>
+
+      <div class="col-md-6">
+        <img src="images/2.jpg"
+             class="img-fluid rounded shadow" alt="Donut Shop">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Contact Us</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form class="bg-light p-4 rounded shadow">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea rows="4" class="form-control"></textarea>
+          </div>
+
+          <button class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <footer class="bg-dark text-light text-center text-lg-start mt-5">
+    <div class="container p-4">
+      <div class="row">
+        <!--about-->
+        <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase"><b>about us</b></h5>
+          <p>
+             IN EVERY BITE WE GIVE LOVE AND TASTE.STAY CONNECTED WITH US. 
+          </p>
+        </div>
+        <!--LINKS-->
+        <div class="col-lg-4 col-md-6 mb-4 mb-md-0" style="font-size: 20px;">
+          <h5 class="text-uppercase"><b>quick links</b></h5>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#home" class="text-light text-decoration-none">home</a></li>
+            <li><a href="#products" class="text-light text-decoration-none">donuts</a></li>
+            <li><a href="#about" class="text-light text-decoration-none">about</a></li>
+            <li><a href="#contact" class="text-light text-decoration-none">contact</a></li>
+          </ul>
+        </div>
+        <!--CONTACT-->
+        <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+          <h5 class="text-uppercase"><b>contact</b><h5>
+            <p>email:khushi90765@gmail.com</p>
+            <p>phone: +91 5567979925</p>
+            <p>location: Ajmer,Rajasthan</p>
+        </div>
+      </div>
+    </div>
+<footer class="text-center py-3 bg-dark text-light">
+  <p class="mb-0">© 2025 Donut Bliss. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
